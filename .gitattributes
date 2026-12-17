@@ -1,0 +1,5 @@
+# Foxhunt by SodaDaPimp
+# The Pager runs these as Linux scripts: keep Unix line endings even when cloned on Windows.
+*.sh text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
